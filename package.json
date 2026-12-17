@@ -67,7 +67,7 @@
     "@types/jest": "^30.0.0",
     "@types/js-yaml": "^4.0.9",
     "@types/make-fetch-happen": "^10.0.4",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.12",
     "@types/node-schedule": "^2.1.8",
     "@types/tunnel": "^0.0.7",
     "@vercel/nft": "^1.11.12",
