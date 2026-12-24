@@ -75,7 +75,7 @@
     "del-cli": "^8.0.1",
     "jest": "^30.5.2",
     "lockfile-lint": "^5.1.1",
-    "oxlint": "^1.96.0",
+    "oxlint": "^1.99.0",
     "pre-commit": "^2.0.0",
     "prettier": "^3.10.3",
     "tsrs": "^0.25.0-ts7.1.0-beta"
