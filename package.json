@@ -44,7 +44,7 @@
     "ejs": "^7.0.2",
     "env-var": "^8.0.0",
     "fast-escape-html": "^1.1.0",
-    "fastq": "^1.20.3",
+    "fastq": "^1.20.5",
     "iconv-lite": "^0.7.3",
     "js-yaml": "^5.5.0",
     "knex": "^3.3.0",
