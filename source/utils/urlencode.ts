@@ -1,8 +1,19 @@
 export function decodeUrl(url: string): string {
-    while (url !== decodeURIComponent(url)) {
-        url = decodeURIComponent(url);
+    let decoded = url;
+    for (;;) {
+        let next: string;
+        try {
+            next = decodeURIComponent(decoded);
+        } catch {
+            // Malformed percent-encoding (e.g. a literal '%' in the query):
+            // keep the last successfully decoded form instead of throwing.
+            return decoded;
+        }
+        if (next === decoded) {
+            return decoded;
+        }
+        decoded = next;
     }
-    return url;
 }
 
 //https://github.com/miniflux/v2/pull/541
