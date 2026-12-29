@@ -51,7 +51,7 @@
     "make-fetch-happen": "^16.0.2",
     "node-schedule": "^2.1.2",
     "pg": "^8.23.1",
-    "socks-proxy-agent": "^10.1.0",
+    "socks-proxy-agent": "^10.1.1",
     "sqlite3": "^6.0.1",
     "telegraf": "^4.16.3",
     "telegraf-throttler": "^0.6.0",
