@@ -13,6 +13,15 @@ test('decodeUrl completely', () => {
     ).toBe('https://www.example.org/url=http://www.example.com/feed/&max=20');
 });
 
+test('decodeUrl keeps malformed percent-encoding instead of throwing', () => {
+    expect(decodeUrl('https://example.org/feed?discount=100%')).toBe(
+        'https://example.org/feed?discount=100%'
+    );
+    expect(decodeUrl('https://example.org/feed?x=%zz')).toBe(
+        'https://example.org/feed?x=%zz'
+    );
+});
+
 test('encodeUrl', () => {
     const tests = new Map<string, string>();
     tests.set(
